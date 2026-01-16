@@ -1,0 +1,57 @@
+name: batch_provider
+description: "Batch file and command manager with macOS terminal style UI"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # File picker
+  file_picker: ^8.1.6
+
+  # Window management
+  window_manager: ^0.4.3
+
+  # UUID for unique IDs
+  uuid: ^3.0.7
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # Drag and drop
+  desktop_drop: ^0.5.0
+
+  # Path utilities
+  path: ^1.9.1
+
+  # MSIX packaging
+  msix: ^3.16.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+msix_config:
+  display_name: Batch Provider
+  publisher_display_name: Gooch
+  identity_name: com.gooch.batchprovider
+  publisher: CN=Gooch
+  msix_version: 1.0.0.0
+  logo_path: windows/runner/resources/app_icon.ico
+  capabilities: runFullTrust
+  install_certificate: false
